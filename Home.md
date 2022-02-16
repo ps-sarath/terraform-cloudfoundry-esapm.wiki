@@ -30,9 +30,8 @@ applications:
 Please make sure to include the specific version of the build pack. JRE versions 
 8,11 and 17 are supported.
 
-`elastic-apm-renewing-firefly` is the elastic APM service instance and `sre-demo-db` is the postgresql instance. These are created throught 
-
-[terraform](https://github.com/ps-sarath/terraform-cloudfoundry-esapm)
+`elastic-apm-renewing-firefly` is the elastic APM service instance and `sre-demo-db` is the postgresql instance. 
+These are created throught [terraform-cloudfoundry-esapm](https://github.com/ps-sarath/terraform-cloudfoundry-esapm)
 
 The application can be deployed using the following command.
 ```
