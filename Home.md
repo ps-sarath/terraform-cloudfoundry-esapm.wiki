@@ -21,10 +21,18 @@ applications:
       JBP_CONFIG_SPRING_AUTO_RECONFIGURATION: '{enabled: false}'
       SPRING_PROFILES_ACTIVE: cloud
       JBP_CONFIG_OPEN_JDK_JRE: '{ jre: { version: 17.+ } }'
+   services:
+      - elastic-apm-renewing-firefly
+      - sre-demo-db
+
 ```
 
 Please make sure to include the specific version of the build pack. JRE versions 
 8,11 and 17 are supported.
+
+`elastic-apm-renewing-firefly` is the elastic APM service instance and `sre-demo-db` is the postgresql instance. These are created throught 
+
+[terraform](https://github.com/ps-sarath/terraform-cloudfoundry-esapm)
 
 The application can be deployed using the following command.
 ```
