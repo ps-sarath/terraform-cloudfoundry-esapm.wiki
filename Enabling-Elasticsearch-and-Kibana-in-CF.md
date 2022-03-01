@@ -25,16 +25,6 @@ Clone the Terraform Scripts form Github Link: https://github.com/saikumarkrack/t
 ### Deploy Elasticsearch, APM and Kibana 
 
 Terraform commands to deploy : Terraform Plan and
-                     Terraform Apply 
-
-
-
-
-### Environment Variable
-
-
-
-
-
+                     Terraform Apply
 
 
