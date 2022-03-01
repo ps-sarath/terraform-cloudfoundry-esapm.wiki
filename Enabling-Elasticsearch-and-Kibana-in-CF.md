@@ -8,5 +8,11 @@ Elastic Search from HSDP Market Place.
 
 # Terraform Script 
 
-Clone the Terraform Scripts for Github Link: https://github.com/philips-labs/terraform-cloudfoundry-esapm
+Clone the Terraform Scripts form Github Link: https://github.com/philips-labs/terraform-cloudfoundry-esapm
+
+### Environment Variable
+
+
+
+
 
