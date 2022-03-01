@@ -5,5 +5,6 @@ Elastic Search from HSDP Market Place.
 
 # Architecture 
 
-![Pasted Graphic](https://user-images.githubusercontent.com/99237439/156138593-5ef562d3-b231-4e31-b39a-1f04380ef2e6.png)
+<img width="462" alt="image" src="https://user-images.githubusercontent.com/99237439/156138721-9e82c1c3-60ce-4680-b656-0d2b0921b19e.png">
+
 
