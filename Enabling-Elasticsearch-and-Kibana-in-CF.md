@@ -10,7 +10,7 @@ Enabling Elasticsearch & Kibana in CF using Terraform script.
 
 Clone the Terraform Scripts form Github Link: https://github.com/saikumarkrack/terraform-cloudfoundry-esapm
 
-### Using HSDP Elastic service , enable Elasticsearch and kibana in CF 
+### Using HSDP Elastic service , enable Elasticsearch and Kibana in CF 
 
 <img width="1258" alt="PastedGraphic-15" src="https://user-images.githubusercontent.com/99237439/156165392-8ca5ba2d-3a9e-4c6e-a201-bdb8a44b423b.png">
 
@@ -27,4 +27,17 @@ Clone the Terraform Scripts form Github Link: https://github.com/saikumarkrack/t
 Terraform commands to deploy : Terraform Plan and
                      Terraform Apply
 
+### Kibana Login Credentials 
+
+Command for getting service keys : CF Service-keys "name of the APM deployed"
+
+command for getting credentials to login to kibana: CF service-key "name of the APM deployed" "service-key"
+
+### Kibana URL 
+
+Command : CF Apps
+
+Open the Kibana Url in the browser and enter the login credentials obtained from the previous step.
+
+<img width="1280" alt="PastedGraphic-19" src="https://user-images.githubusercontent.com/99237439/156172508-151c5a16-597e-4105-ab1f-c9e915d10778.png">
 
