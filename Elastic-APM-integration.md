@@ -34,7 +34,7 @@ Provide path to application .Jar file, buildpack details and APM service details
 
 Command : CF push
 
-![PastedGraphic-13](https://user-images.githubusercontent.com/99237439/156158391-79254864-e696-4ad6-9150-ca2e1b6d0cef.png)
+![PastedGraphic-20](https://user-images.githubusercontent.com/99237439/156301577-06039a2c-c266-4967-b297-f47e5eb2645e.png)
 
 ### Validate in Kibana
 
