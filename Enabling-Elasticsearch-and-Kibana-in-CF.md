@@ -16,17 +16,11 @@ Using HSDP elastic service from CF marketplace
 
 <img width="1258" alt="PastedGraphic-15" src="https://user-images.githubusercontent.com/99237439/156165392-8ca5ba2d-3a9e-4c6e-a201-bdb8a44b423b.png">
 
-### Space and Org Variables in data.tf 
+### Space and Org Variables
 
-Declare variables in data.tf
+Declare variables in terraform.tfvars
 
-<img width="1280" alt="PastedGraphic-17" src="https://user-images.githubusercontent.com/99237439/156165909-ae36de1e-a7d9-4512-aabc-f6383dac8434.png">
-
-### Passing Variables to Kibana.tf 
-
-Pass values to environment variables 
-
-<img width="1261" alt="PastedGraphic-18" src="https://user-images.githubusercontent.com/99237439/156166387-88813d0c-037b-46c3-a75a-9ad150a0c10c.png">
+<img width="742" alt="PastedGraphic-24" src="https://user-images.githubusercontent.com/99237439/156969733-f2e875da-a77b-49fa-a21e-2ec73032cf2b.png">
 
 ### Deploy Elasticsearch, APM and Kibana 
 
