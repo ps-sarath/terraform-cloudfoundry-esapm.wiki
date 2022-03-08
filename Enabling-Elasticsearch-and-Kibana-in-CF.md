@@ -8,17 +8,18 @@ Enabling Elasticsearch & Kibana in CF using Terraform script.
 
 ### Terraform Script 
 
-Clone the Terraform Scripts form Github Link: https://github.com/saikumarkrack/terraform-cloudfoundry-esapm
+Terraform Script Github Link: https://github.com/philips-internal/ampm-sre-a3-elastic-apm
 
 ### Enable Elasticsearch and Kibana in CF 
 
 Using HSDP elastic service from CF marketplace 
+cf_space is used for creating namespace for Elastic APM and Kibana 
 
-<img width="1258" alt="PastedGraphic-15" src="https://user-images.githubusercontent.com/99237439/156165392-8ca5ba2d-3a9e-4c6e-a201-bdb8a44b423b.png">
+<img width="1277" alt="PastedGraphic-26" src="https://user-images.githubusercontent.com/99237439/157219255-c798789e-ef69-46e4-a942-30e36f6ae68b.png">
 
 ### Space and Org Variables
 
-Declare variables in terraform.tfvars
+Pass values to org, space in terraform.tfvars  
 
 <img width="742" alt="PastedGraphic-24" src="https://user-images.githubusercontent.com/99237439/156969733-f2e875da-a77b-49fa-a21e-2ec73032cf2b.png">
 
@@ -39,5 +40,5 @@ Command : CF Apps
 
 Open the Kibana Url in the browser and enter the login credentials obtained from the previous step.
 
-<img width="1280" alt="PastedGraphic-21" src="https://user-images.githubusercontent.com/99237439/156302621-f6c19b45-2555-4f03-b355-0745bc795558.png">
+<img width="1247" alt="PastedGraphic-27" src="https://user-images.githubusercontent.com/99237439/157219621-a3a5ad3c-58b4-4cdf-9301-70ebfe6731f6.png">
 
