@@ -1,7 +1,7 @@
 # Terraform for elastic APM deployment for AmPM
 ***
 
-* @see `git@github.com:philips-labs/terraform-cloudfoundry-esapm.git` for upstream.
+* @see `https://github.com/philips-internal/ampm-sre-a3-elastic-apm` for upstream.
 
 * @see `git@github.com:ps-sarath/sre-demo-springboot` for a sample app
 
