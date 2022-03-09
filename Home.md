@@ -1,4 +1,4 @@
-# Terraform for deployment of Elastic APM in ClouFoundry
+# Terraform for deployment of Elastic APM in CloudFoundry
 
 * [Steps to setup APM server in HSDP](https://github.com/ps-sarath/terraform-cloudfoundry-esapm/wiki/Terraform-for-elastic-APM-deployment-for-AmPM)
 * [Steps to push applications to CF](https://github.com/Mithinkumar-partner/Pushing-codeto-CF/wiki/Pushing-code-to-CF)
